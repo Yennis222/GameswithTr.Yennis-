@@ -1,6 +1,6 @@
 # Teacher Yennis's Number Games
 
-Made with ♥ by Teacher Yennis for the children of NCDC.
+Made with ♥ by Teacher Yennis for the children of Muntinlupa.
 
 Three short number games for young children (about 3 to 6 years old) to play at home with their family. Everything is in one file, `index.html`, so it works on a phone, a tablet or a computer, in landscape or portrait.
 
@@ -27,7 +27,7 @@ Open the GitHub Pages link in any web browser. No app or sign-in is needed. The 
 
 ## Notes
 
-- Made by Teacher Yennis during KOICA volunteer work in Muntinlupa, Philippines (2026), for the children and families of NCDC.
+- Made by Teacher Yennis during KOICA volunteer work in the Philippines (2026), for the children and families of Muntinlupa.
 - The Cat and Hamster pictures in "Who has more?" were made for this project.
-- The Numberblocks character pictures in "Number 5's House" belong to their owners (Alphablocks Ltd / BBC). They are used here only for free, non-commercial learning with the children of NCDC. If the owners ask, they will be removed.
+- The Numberblocks character pictures in "Number 5's House" belong to their owners (Alphablocks Ltd / BBC). They are used here only for free, non-commercial learning with the children of Muntinlupa. If the owners ask, they will be removed.
 - Free to use for learning at home and in class. Please do not sell this project.
